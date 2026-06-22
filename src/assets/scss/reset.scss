@@ -1,0 +1,90 @@
+:root {
+  --vxe-ui-font-primary-color: #5861FE !important;
+}
+
+
+html,
+body,
+#app {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow: hidden;
+  font-family: 'PingFang SC', 'Microsoft YaHei', 'Helvetica Neue', 'Arial', sans-serif;
+}
+
+div {
+  box-sizing: border-box;
+}
+
+ul, li {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+a {
+  color: #333;
+  text-decoration: none;
+}
+
+h1, h2, h3, h4, h5, h6, p {
+  margin: 0;
+  padding: 0;
+  font-weight: normal;
+}
+
+img {
+  width: auto;
+  height: auto;
+  outline: none;
+  border: none;
+}
+
+input,
+input:focus {
+  outline: none;
+  border: none;
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 30px white inset !important;
+  box-shadow: 0 0 0 30px white inset !important;
+  -webkit-text-fill-color: #000 !important;
+}
+
+button {
+  outline: none;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.el-tooltip__trigger:focus-visible {
+  outline: unset;
+}
+
+.el-upload:focus {
+  border-color: #000 !important;
+  color: #000 !important;
+}
+
+.drawer-footer-wrapper {
+  display: flex;
+  justify-content: center;
+  gap: 10px; /* 按钮之间的间距 */
+  padding: 10px 20px; /* 底部按钮的内边距 */
+  box-shadow: 1px 0 5px rgba(0, 0, 0, 0.1); /* 添加阴影效果 */
+}
+
+.el-form--inline .el-form-item {
+  margin-right: 16px !important;
+}
+
+.el-message-box__headerbtn:focus .el-message-box__close,
+.el-message-box__headerbtn:hover .el-message-box__close {
+  color: #5861FE !important;
+}

@@ -1,0 +1,34 @@
+$el-color-primary: #5861FE;
+$el-color-primary-light: #f0f9eb;
+$el-text-color: #5861FE;
+
+
+:deep(.el-collapse) {
+  border-bottom: 0;
+}
+
+:deep(.el-collapse-item__header) {
+  padding: 0;
+}
+
+:deep(.el-collapse-item__content) {
+  padding-bottom: 0;
+}
+
+:deep(.el-dropdown-menu__item:not(.is-disabled):hover, .el-dropdown-menu__item:not(.is-disabled):focus) {
+  background-color: #f0f2f5;
+}
+
+:deep(.el-tag--plain.el-tag--info) {
+  --el-tag-bg-color: var(--el-fill-color-blank);
+  --el-tag-border-color: var(--el-color-info-light-5);
+  --el-tag-hover-color: var(--el-color-info);
+}
+
+:deep(.el-alert--primary.is-light) {
+  background-color: #ebebff;
+}
+
+.el-select-dropdown__list .el-select-dropdown__item.is-selected {
+  background-color: #f0f2f5;
+}
